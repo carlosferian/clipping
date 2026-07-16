@@ -1,0 +1,6 @@
+# Ignora tudo por padrão...
+**/**
+
+# ...e envia ao Apps Script APENAS os arquivos do projeto clasp.
+!appsscript.json
+!Code.gs
